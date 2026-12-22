@@ -1,0 +1,22 @@
+# Configuração local
+.env
+
+# Arquivos reais e relatórios: nunca versionar
+*.txt
+*.TXT
+*.xlsx
+!requirements.txt
+!exemplos/*.TXT
+
+# PyInstaller
+build/
+dist/
+*.spec
+*.exe
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
