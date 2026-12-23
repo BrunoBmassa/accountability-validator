@@ -2,6 +2,10 @@
 
 > **EN:** Python validator that checks fixed-width TXT accountability files position by position before they are sent to the bank, reporting line, field, position, value found and reason for each problem.
 
+![Validação de um arquivo de exemplo reprovado: cada problema com linha, campo, posição, valor e motivo.](docs/app.png)
+<sub>Validação de um arquivo de exemplo reprovado: cada problema com linha, campo, posição, valor e motivo.</sub>
+
+
 Valida, **posição a posição**, os arquivos TXT de prestação de contas que o escritório envia ao banco, **antes do envio**. Um arquivo recusado pelo banco atrasa o repasse; aqui cada problema aparece com a linha, o campo, a posição, o valor encontrado e o motivo.
 
 Funciona com interface (duplo clique) ou pela linha de comando, e exporta o relatório para Excel.
